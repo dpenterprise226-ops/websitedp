@@ -28,4 +28,3 @@ Todo el contenido principal (servicios, Pixnuby, filosofía de trabajo en 4 paso
 2. Importa el proyecto en [Vercel](https://vercel.com).
 3. Vercel detectará Next.js automáticamente (`npm run build`).
 4. Configura tu dominio personalizado y publica.
-# websitedp
