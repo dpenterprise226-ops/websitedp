@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DP INTECH — Sitio Web Corporativo
 
-## Getting Started
+Sitio web corporativo de **DP INTECH** (*Tecnología · Innovación · Soluciones Digitales*), construido con **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **GSAP + ScrollTrigger**, **Lenis** y **react-hook-form + zod**.
 
-First, run the development server:
+## Ejecución en local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre `http://localhost:3000` en tu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Cómo editar el contenido
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Todo el contenido principal (servicios, Pixnuby, filosofía de trabajo en 4 pasos, cifras clave, proyectos, clientes, artículos de blog y datos de contacto) está centralizado en:
 
-## Learn More
+- `src/data/siteData.ts`
 
-To learn more about Next.js, take a look at the following resources:
+## Placeholders de medios recomendados
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Hero:** Vídeo corporativo en `1920x1080 px` (MP4/WebM comprimido, muted, loop) o imagen de alto contraste.
+- **Servicios:** Imágenes en `1600x1000 px` (WebP/AVIF) para *Desarrollo de software a la medida*, *Diseño y desarrollo de sitios web* y *Sistemas de seguridad integrales*.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Despliegue en Vercel
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Sube el repositorio a GitHub/GitLab/Bitbucket.
+2. Importa el proyecto en [Vercel](https://vercel.com).
+3. Vercel detectará Next.js automáticamente (`npm run build`).
+4. Configura tu dominio personalizado y publica.
+# websitedp
