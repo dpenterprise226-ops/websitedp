@@ -96,7 +96,7 @@ export function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-[#E6F2EF]/10 pt-8 text-xs text-[#E6F2EF]/50 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} DP INTECH. Todos los derechos reservados.</p>
+          <p>© 2026 DP INTECH. Todos los derechos reservados.</p>
           <div className="flex gap-6">
             <Link href="/privacidad" className="hover:text-[#E6F2EF]">
               Política de privacidad
